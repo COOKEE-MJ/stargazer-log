@@ -1,0 +1,30 @@
+[
+  {
+    "repository": "octocat/Spoon-Knife",
+    "description": "This repository is a friendly place to practice GitHub workflows.",
+    "language": "HTML",
+    "stars": 12400,
+    "starredAt": "2026-08-26"
+  },
+  {
+    "repository": "github/docs",
+    "description": "The open-source repository for GitHub's documentation.",
+    "language": "JavaScript",
+    "stars": 17800,
+    "starredAt": "2026-08-19"
+  },
+  {
+    "repository": "microsoft/vscode",
+    "description": "Visual Studio Code is a lightweight but powerful source code editor.",
+    "language": "TypeScript",
+    "stars": 170000,
+    "starredAt": "2026-08-07"
+  },
+  {
+    "repository": "denoland/deno",
+    "description": "A secure runtime for JavaScript and TypeScript.",
+    "language": "Rust",
+    "stars": 98000,
+    "starredAt": "2026-07-28"
+  }
+]
